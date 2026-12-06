@@ -944,7 +944,7 @@ __metadata:
     eslint-config-prettier: "npm:10.1.9"
     eslint-plugin-prettier: "npm:5.5.7"
     lint-staged: "npm:17.6.3"
-    prettier: "npm:3.10.1"
+    prettier: "npm:3.10.2"
     rimraf: "npm:6.1.4"
     tsdown: "catalog:"
     turbo: "npm:2.11.13"
@@ -3783,14 +3783,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"discord-api-types@npm:^0.38.1, discord-api-types@npm:^0.38.33, discord-api-types@npm:^0.38.50":
-  version: 0.38.60
-  resolution: "discord-api-types@npm:0.38.60"
-  checksum: 10/0554dab9a587349588b46708dda068138918ec76ae19e4f0acb8864ed0c995ae9e6db623906d9505d71e6f2f73f4e5afb0fd15402fe66aafaf716d380f76f0e4
-  languageName: node
-  linkType: hard
-
-"discord-api-types@npm:^0.38.59":
+"discord-api-types@npm:^0.38.1, discord-api-types@npm:^0.38.33, discord-api-types@npm:^0.38.50, discord-api-types@npm:^0.38.59":
   version: 0.38.62
   resolution: "discord-api-types@npm:0.38.62"
   checksum: 10/d08145df1040086ca526adc4a6fd6b9058b574b4b9884f05560190765a9137c5685b6c9dcb621b23112a1e2bde64b28d3b35c94e525c8cafb6abf7d8472054b6
@@ -7933,12 +7926,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.10.1, prettier@npm:^3.10.1":
-  version: 3.10.1
-  resolution: "prettier@npm:3.10.1"
+"prettier@npm:3.10.2, prettier@npm:^3.10.1":
+  version: 3.10.2
+  resolution: "prettier@npm:3.10.2"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10/ab4fc7bbee5823eb99200f89172e1dc360a8225facc19db336f30aa4e089bd8576f141ca8e129ce6ce850f1d7beb4d6e8b7630c2522b3b2fdc62330114f828b2
+  checksum: 10/c8fcdb1d94dcbd1c1b5a3b78b4a40ddc7b449b67859210e1b4ee4892bb50d328842f6b917ae63592bb98fb1e53a067ab27eeb77ef740e807546c00508b312111
   languageName: node
   linkType: hard
 
