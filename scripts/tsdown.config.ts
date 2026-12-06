@@ -2,15 +2,13 @@ import { defineConfig, type UserConfig } from 'tsdown';
 import Replace from 'unplugin-replace/rolldown';
 
 const baseOptions: UserConfig = {
-	clean: true,
-	entry: ['src/**/*.ts'],
+	entry: ['src/index.ts', 'src/register.ts'],
 	dts: true,
 	minify: false,
 	deps: { neverBundle: true },
 	sourcemap: true,
 	target: 'es2024',
 	tsconfig: 'src/tsconfig.json',
-	treeshake: true,
 	outDir: 'dist',
 	format: 'esm'
 };
