@@ -1,9 +1,9 @@
-/* eslint-disable import-x/no-duplicates */
 import './index';
 
 import { container, Plugin, postInitialization, postLogin, preGenericsInitialization, preLogin, SapphireClient } from '@sapphire/framework';
 import type { ClientOptions } from 'discord.js';
-import { CronTaskHandler, CronTaskStore } from './index';
+import { CronTaskHandler } from './lib/CronTaskHandler';
+import { CronTaskStore } from './lib/structures/CronTaskStore';
 
 export class CronTaskPlugin extends Plugin {
 	public static override [preGenericsInitialization](this: SapphireClient, options: ClientOptions) {
@@ -16,8 +16,11 @@ export class CronTaskPlugin extends Plugin {
 
 	public static override async [preLogin](this: SapphireClient) {
 		if (container.cronTasks.disableSentry) return;
-		// eslint-disable-next-line require-atomic-updates
-		container.cronTasks.sentry = await import('@sentry/node').catch(() => undefined);
+
+		try {
+			const sentry = await import('@sentry/node');
+			container.cronTasks.sentry ??= sentry;
+		} catch {}
 	}
 
 	public static override [postLogin](this: SapphireClient) {
