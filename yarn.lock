@@ -934,7 +934,7 @@ __metadata:
     "@types/node": "catalog:"
     "@typescript-eslint/eslint-plugin": "npm:8.74.0"
     "@typescript-eslint/parser": "npm:8.74.0"
-    cz-conventional-changelog: "npm:3.3.0"
+    cz-conventional-changelog: "npm:4.0.0"
     discord.js: "npm:14.28.1"
     eslint: "npm:10.16.0"
     eslint-config-prettier: "npm:10.1.9"
@@ -3395,6 +3395,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"commitizen@npm:^4.3.2 || ^5.0.0":
+  version: 5.0.2
+  resolution: "commitizen@npm:5.0.2"
+  dependencies:
+    cachedir: "npm:2.4.0"
+    cz-conventional-changelog: "npm:3.3.0"
+    dedent: "npm:1.7.2"
+    detect-indent: "npm:7.0.2"
+    glob: "npm:15.0.0"
+    inquirer: "npm:8.2.7"
+    minimist: "npm:1.2.8"
+    strip-json-comments: "npm:5.1.0"
+  bin:
+    commitizen: bin/commitizen
+    cz: bin/git-cz
+    git-cz: bin/git-cz
+  checksum: 10/162eca6d8afc738918fd63e84d055df771bafa215daabaadc08cd3e15a510943eabd236a5b5abd6e4b404eff36b602c51137e49db96cf5dbb293dbeee474f4c1
+  languageName: node
+  linkType: hard
+
 "concat-map@npm:0.0.1":
   version: 0.0.1
   resolution: "concat-map@npm:0.0.1"
@@ -3563,6 +3583,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"cz-conventional-changelog@npm:4.0.0":
+  version: 4.0.0
+  resolution: "cz-conventional-changelog@npm:4.0.0"
+  dependencies:
+    "@commitlint/load": "npm:^21.3.0"
+    commitizen: "npm:^4.3.2 || ^5.0.0"
+    conventional-commit-types: "npm:^3.0.0"
+    word-wrap: "npm:^1.2.5"
+  dependenciesMeta:
+    "@commitlint/load":
+      optional: true
+  checksum: 10/20ec3d7395be8f6a716fa535ccea6f0b3877fb1ea4d57f797b76e235703a62b6f6565f271d4f399754e7774c58ac5fe80693267fdf4967cdc92b27c03b53e28a
+  languageName: node
+  linkType: hard
+
 "damerau-levenshtein@npm:^1.0.8":
   version: 1.0.8
   resolution: "damerau-levenshtein@npm:1.0.8"
@@ -3638,6 +3673,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"dedent@npm:1.7.2":
+  version: 1.7.2
+  resolution: "dedent@npm:1.7.2"
+  peerDependencies:
+    babel-plugin-macros: ^3.1.0
+  peerDependenciesMeta:
+    babel-plugin-macros:
+      optional: true
+  checksum: 10/30b9062290dca72b0f5a6cd3667633448cef8cd0dec602eab61015741269ad49df90cabf0521f9a32d134ceab4e21aa7f097258c55cc3baadef94874686d6480
+  languageName: node
+  linkType: hard
+
 "deep-is@npm:^0.1.3":
   version: 0.1.4
   resolution: "deep-is@npm:0.1.4"
@@ -3701,6 +3748,13 @@ __metadata:
   version: 6.1.0
   resolution: "detect-indent@npm:6.1.0"
   checksum: 10/ab953a73c72dbd4e8fc68e4ed4bfd92c97eb6c43734af3900add963fd3a9316f3bc0578b018b24198d4c31a358571eff5f0656e81a1f3b9ad5c547d58b2d093d
+  languageName: node
+  linkType: hard
+
+"detect-indent@npm:7.0.2":
+  version: 7.0.2
+  resolution: "detect-indent@npm:7.0.2"
+  checksum: 10/ef215d1b55a14f677ce03e840973b25362b6f8cd3f566bc82831fa1abb2be6a95423729bc573dc2334b1371ad7be18d9ec67e1a9611b71a04cb6d63f0d8e54cc
   languageName: node
   linkType: hard
 
@@ -5291,6 +5345,16 @@ __metadata:
   dependencies:
     is-glob: "npm:^4.0.3"
   checksum: 10/c13ee97978bef4f55106b71e66428eb1512e71a7466ba49025fc2aec59a5bfb0954d5abd58fc5ee6c9b076eef4e1f6d3375c2e964b88466ca390da4419a786a8
+  languageName: node
+  linkType: hard
+
+"glob@npm:15.0.0":
+  version: 15.0.0
+  resolution: "glob@npm:15.0.0"
+  dependencies:
+    minimatch: "npm:^11.0.5"
+    path-scurry: "npm:^4.1.0"
+  checksum: 10/e68b925d20ba78dfa43f44335d1aa54990d5ab5eee6536107472e859aa9bbdc92a34b3b9a2c8bf5a79ca412f7ff5fb518b1627b8dfdc08987495f6b2e26d5570
   languageName: node
   linkType: hard
 
@@ -7770,6 +7834,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"path-scurry@npm:^4.1.0":
+  version: 4.1.0
+  resolution: "path-scurry@npm:4.1.0"
+  checksum: 10/b08964771d5e0ea0a92b01bd5c4adc1d313587b9679d2ed347ffa7dbefb8a4ff2809979e68d50e1e85d35176121e7300c6882dd5911783e205abac606ceacae5
+  languageName: node
+  linkType: hard
+
 "path-type@npm:^4.0.0":
   version: 4.0.0
   resolution: "path-type@npm:4.0.0"
@@ -8863,6 +8934,13 @@ __metadata:
   version: 3.1.1
   resolution: "strip-json-comments@npm:3.1.1"
   checksum: 10/492f73e27268f9b1c122733f28ecb0e7e8d8a531a6662efbd08e22cccb3f9475e90a1b82cab06a392f6afae6d2de636f977e231296400d0ec5304ba70f166443
+  languageName: node
+  linkType: hard
+
+"strip-json-comments@npm:5.1.0":
+  version: 5.1.0
+  resolution: "strip-json-comments@npm:5.1.0"
+  checksum: 10/a02e5f6ec015a34d9d177c68641ef68b7c7caa7fb516bc2443a488864cb8703dbb204e2e867d489d9080d9a937910c17110167469d280fe3cabaf031cac7e560
   languageName: node
   linkType: hard
 
