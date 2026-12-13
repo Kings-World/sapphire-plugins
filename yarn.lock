@@ -805,100 +805,100 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@inquirer/ansi@npm:^2.1.2":
-  version: 2.1.2
-  resolution: "@inquirer/ansi@npm:2.1.2"
-  checksum: 10/ff17f26b2b0741c84c1d083769ffe01ebb97c8e24bce3c640f9044a1010eed6a7d91789afc411c350cc335d65b4f7627773239873544aec6b57abb67fc072362
+"@inquirer/ansi@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "@inquirer/ansi@npm:3.0.0"
+  checksum: 10/cae2580b0c824a36ddd229c10c25eeeea427e4289bce92b0b412248d4bcdf6a0ecfb98961de13c7b9b916fd7ba6da6e7a22e7d33b6d944d8f4416606b7324e80
   languageName: node
   linkType: hard
 
-"@inquirer/checkbox@npm:^5.3.2":
-  version: 5.3.2
-  resolution: "@inquirer/checkbox@npm:5.3.2"
+"@inquirer/checkbox@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@inquirer/checkbox@npm:6.0.0"
   dependencies:
-    "@inquirer/ansi": "npm:^2.1.2"
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/figures": "npm:^2.1.1"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/ansi": "npm:^3.0.0"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/figures": "npm:^3.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/8fa45ed21093224c28c8ab240990fe0c3e56b652cacc7581ddc8e701d46ada59c871061a552b3f8fff257a86d7aaf8ad9b5811e57053fef76245baba3fd4a098
+  checksum: 10/53d66c4e72aae9df62f423944407b1cceeb03e40ff73ff84a9a6da1b7cc915d82208e4ddda96e0a485c741cae457fa423d90285b5fca7675f77bda493f7f7697
   languageName: node
   linkType: hard
 
-"@inquirer/confirm@npm:^6.4.2":
-  version: 6.4.2
-  resolution: "@inquirer/confirm@npm:6.4.2"
+"@inquirer/confirm@npm:^7.0.0":
+  version: 7.0.0
+  resolution: "@inquirer/confirm@npm:7.0.0"
   dependencies:
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/f2c83f93ed99b52c6064717f6ebd899368ae12ffdcca7e3d6e55bc124d2a88e37d23be76764fc047bfdb13cc81e2463f8e1f13b5dd05fa7a29f8e2a4a351d534
+  checksum: 10/a28da637d5f6e6db5acbcb8136339f67c97c01e8c7ee2fd4159f4fbd79cbfbe9fddc9e5b51863f008fbf725ed66c52751a6afe30c45cdd9a54417bad73746021
   languageName: node
   linkType: hard
 
-"@inquirer/core@npm:^12.1.2":
-  version: 12.1.2
-  resolution: "@inquirer/core@npm:12.1.2"
+"@inquirer/core@npm:^13.0.0":
+  version: 13.0.0
+  resolution: "@inquirer/core@npm:13.0.0"
   dependencies:
-    "@inquirer/ansi": "npm:^2.1.2"
-    "@inquirer/figures": "npm:^2.1.1"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/ansi": "npm:^3.0.0"
+    "@inquirer/figures": "npm:^3.0.0"
+    "@inquirer/type": "npm:5.0.0"
     cli-width: "npm:^4.1.0"
     fast-string-width: "npm:^3.0.2"
     fast-wrap-ansi: "npm:^0.2.0"
-    mute-stream: "npm:^3.0.0"
+    mute-stream: "npm:^4.0.0"
     signal-exit: "npm:^4.1.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/d9471e273b89dfe857b234038a32790c8abd23a0335c267438d8b1937f653c6c9b03e00ce69c16d403de243bc24430b6a8d642b4cdc3729fb26aef39226dd2dd
+  checksum: 10/c7e004a0e7e58f13d6accf5d6c77b5b44604073ff985265465a3bd0cc832badc92b6bf13179915a15a23df205a5fbfc3ef0d6e490e9c7f63cc31bfcf72d520d0
   languageName: node
   linkType: hard
 
-"@inquirer/editor@npm:^5.5.1":
-  version: 5.5.1
-  resolution: "@inquirer/editor@npm:5.5.1"
+"@inquirer/editor@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@inquirer/editor@npm:6.0.0"
   dependencies:
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/external-editor": "npm:^3.1.2"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/external-editor": "npm:^4.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/e7afecb979a2d1b4c4432011202a680956fc1af1ccfd57f4f1cf3d6723e9a13e1b0bb51788f67f98df7e3f2ba2663a3845177ce2fc8708eb5e4bc93f0e8d3987
+  checksum: 10/8bc13504ffd42d06492cae49dea75e3e6ec7aea8d94e8280b05b8290e901e292e2b179e3f58b7cdd055c8deed5f374c32692a4b7056e7e1d20ae4d527266f62b
   languageName: node
   linkType: hard
 
-"@inquirer/expand@npm:^5.2.2":
-  version: 5.2.2
-  resolution: "@inquirer/expand@npm:5.2.2"
+"@inquirer/expand@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@inquirer/expand@npm:6.0.0"
   dependencies:
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/eaab03b78aae11b97083ec168a527c1c46c3014bf9e91c6b2a3527db1de4a77b490fc2eb6107ddcb997efcfe038eb90b1912b9d6b19e7f46fc33a99ed02342d0
+  checksum: 10/fe5789ddc3b0fb800b5ec919fc12589b922a369a378dc767ddec701753adbb3507490c8b6611897e8f5cff00b6f80ec0ec240a8b53678601fac6ec84cb7f43a7
   languageName: node
   linkType: hard
 
-"@inquirer/external-editor@npm:^3.1.2":
-  version: 3.1.2
-  resolution: "@inquirer/external-editor@npm:3.1.2"
+"@inquirer/external-editor@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "@inquirer/external-editor@npm:4.0.0"
   dependencies:
     chardet: "npm:^2.1.1"
     iconv-lite: "npm:^0.7.2"
@@ -907,143 +907,143 @@ __metadata:
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/4e85bbd8a30a576cef525e28a64393d5421b5e81e4977ada3a995b90dce4572be0a162e2adf783cbe1dbcc5591d92d5cac7f1931db44b64800d7a0e3b78eb50f
+  checksum: 10/29ca3586ec2efe734ce23a3e653d3e6167014535d45e28a7430823a3694d6873a92073cd2f0f093a7505ea4a1f0319a605e41432b9fb1b118cbb295589f6ea80
   languageName: node
   linkType: hard
 
-"@inquirer/figures@npm:^2.1.1":
-  version: 2.1.1
-  resolution: "@inquirer/figures@npm:2.1.1"
-  checksum: 10/20e56bc97edb0f32773d21069bbc3ed3d0890342e654d27238f91d117684584dab453e020016c866a51be6485d79a87e5157a43f3e682a5f82d682282c86c441
+"@inquirer/figures@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "@inquirer/figures@npm:3.0.0"
+  checksum: 10/3174cb6eef6fd120edacd1f881656f59c3e6c6a9857e669a0812bf5fb5e38fbad52d6ea4a96d578c5ecfd04d52afd1b5a4b7180cd11745f9a314d835eed99567
   languageName: node
   linkType: hard
 
-"@inquirer/input@npm:^5.2.2":
-  version: 5.2.2
-  resolution: "@inquirer/input@npm:5.2.2"
+"@inquirer/input@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@inquirer/input@npm:6.0.0"
   dependencies:
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/da0899ee5f441d275f534c344aafc167a423b7dc063d9052af4d2e3566b345494ebb7821cb93a9335add82228f53a4176ab9de985d33f208631ac1f38d2485f0
+  checksum: 10/fa189cac97e9595017ede95d984fb447ed2f44f4df62b9d19882bc231908b2948b1c449006c222dd829bc70afbbd47752e8d3abc1f23c89dcb645bd2c25faf3c
   languageName: node
   linkType: hard
 
-"@inquirer/number@npm:^4.3.2":
-  version: 4.3.2
-  resolution: "@inquirer/number@npm:4.3.2"
+"@inquirer/number@npm:^5.0.0":
+  version: 5.0.0
+  resolution: "@inquirer/number@npm:5.0.0"
   dependencies:
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/11ef86fdc171a3d7b42aa7d25a3ec779d9526958c42ca7e184d660dc22f3342624d9582433ea6b5ad90bf90b3b50347d095e9dc272b9721ee878b832b3a1059c
+  checksum: 10/b20f94e9599c01d5cc6ac0634b64398290c93d91817af55f4d707275f6afe475526d7e50b3cdeef45f7d2db45cc3ab336dbd8d41e330dc31547185d8aa52f5dd
   languageName: node
   linkType: hard
 
-"@inquirer/password@npm:^5.3.2":
-  version: 5.3.2
-  resolution: "@inquirer/password@npm:5.3.2"
+"@inquirer/password@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@inquirer/password@npm:6.0.0"
   dependencies:
-    "@inquirer/ansi": "npm:^2.1.2"
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/ansi": "npm:^3.0.0"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/4c0726d147a2f4301eb8661f10e31d712a999e781535e49a5237387f979ce02d2e817582a2cda5b5d6195a9f43c0ec546c6d220b8c2f36ee1feaa389023cba10
+  checksum: 10/45bfda2f851a1897daa764e1cb68ff69e26593bf8aa84ebae13af99b44b444d0707c3ff565a9380a6b0dff49435c907518626e96ac742cdc210d76630ef38171
   languageName: node
   linkType: hard
 
-"@inquirer/prompts@npm:^8.8.1":
-  version: 8.8.2
-  resolution: "@inquirer/prompts@npm:8.8.2"
+"@inquirer/prompts@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "@inquirer/prompts@npm:9.0.0"
   dependencies:
-    "@inquirer/checkbox": "npm:^5.3.2"
-    "@inquirer/confirm": "npm:^6.4.2"
-    "@inquirer/editor": "npm:^5.5.1"
-    "@inquirer/expand": "npm:^5.2.2"
-    "@inquirer/input": "npm:^5.2.2"
-    "@inquirer/number": "npm:^4.3.2"
-    "@inquirer/password": "npm:^5.3.2"
-    "@inquirer/rawlist": "npm:^5.4.2"
-    "@inquirer/search": "npm:^4.4.2"
-    "@inquirer/select": "npm:^5.3.2"
+    "@inquirer/checkbox": "npm:^6.0.0"
+    "@inquirer/confirm": "npm:^7.0.0"
+    "@inquirer/editor": "npm:^6.0.0"
+    "@inquirer/expand": "npm:^6.0.0"
+    "@inquirer/input": "npm:^6.0.0"
+    "@inquirer/number": "npm:^5.0.0"
+    "@inquirer/password": "npm:^6.0.0"
+    "@inquirer/rawlist": "npm:^6.0.0"
+    "@inquirer/search": "npm:^5.0.0"
+    "@inquirer/select": "npm:^6.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/cd6cb963018572b75fd023a9602d9583f35baa3997dc1f6f70c59b4efc2253810c6a06ed6ae861f502d85011bcf5cc3183f0410fbf9e4e28c253bff2339ea099
+  checksum: 10/50f4fd92939033ead895a43a32d60947c822e775156adb1a5f455a246f22c8570ea1986ec5016be26c2fdb27daa7f0bf2b39a551a073ecedb970be33d2c8ba0d
   languageName: node
   linkType: hard
 
-"@inquirer/rawlist@npm:^5.4.2":
-  version: 5.4.2
-  resolution: "@inquirer/rawlist@npm:5.4.2"
+"@inquirer/rawlist@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@inquirer/rawlist@npm:6.0.0"
   dependencies:
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/2d764aabb3faef3db94363ff54c1d4eac5c37de34b724438da4b7882da2310d9d73ec6c50aecaf2f18441dafc4d2ec4127b107c39d88542123c7a68c4f42a0e7
+  checksum: 10/95ad5a91aa4d82a64a7b1c1e8ffdeada55af169f9b7259ec974b87459520ca3a902842fa30d18249a27cfb6b60bf1eeb8796483c6f36a91f2e2f0298208aa427
   languageName: node
   linkType: hard
 
-"@inquirer/search@npm:^4.4.2":
-  version: 4.4.2
-  resolution: "@inquirer/search@npm:4.4.2"
+"@inquirer/search@npm:^5.0.0":
+  version: 5.0.0
+  resolution: "@inquirer/search@npm:5.0.0"
   dependencies:
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/figures": "npm:^2.1.1"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/figures": "npm:^3.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/c2cb379d3cb700e6b34252ef5205f05060ed3d8b66a5ebb73db590c11a360a2221acb4e947992965d38dcced0de8eb123f93dfefc26e853b68d9b03a4bfddfc7
+  checksum: 10/a72a9bf5779cec0f64efbef2668fefabc23711e99ab197210e0e4b232380f4177b07ac213b06b1962a3b112cf92d02dfc59e1a7a29463ee28a73e8484c365b6f
   languageName: node
   linkType: hard
 
-"@inquirer/select@npm:^5.3.2":
-  version: 5.3.2
-  resolution: "@inquirer/select@npm:5.3.2"
+"@inquirer/select@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@inquirer/select@npm:6.0.0"
   dependencies:
-    "@inquirer/ansi": "npm:^2.1.2"
-    "@inquirer/core": "npm:^12.1.2"
-    "@inquirer/figures": "npm:^2.1.1"
-    "@inquirer/type": "npm:4.3.2"
+    "@inquirer/ansi": "npm:^3.0.0"
+    "@inquirer/core": "npm:^13.0.0"
+    "@inquirer/figures": "npm:^3.0.0"
+    "@inquirer/type": "npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/5767c02bb15ecdb02932464460260e5960e69e263c31c934785498101a053e835bfb22ba3ee1b0d964a0f4e2902f7c9d3b0321efa9898b1ce2ee072a79720240
+  checksum: 10/df10f587474390058cb7932616c413c4ba22fcf77a646e618fad1c88a2cfb2b9b591d3580e41768b297ac9bf55b525093500d11251ca2bf41cfb19ea062a117c
   languageName: node
   linkType: hard
 
-"@inquirer/type@npm:4.3.2":
-  version: 4.3.2
-  resolution: "@inquirer/type@npm:4.3.2"
+"@inquirer/type@npm:5.0.0":
+  version: 5.0.0
+  resolution: "@inquirer/type@npm:5.0.0"
   peerDependencies:
     "@types/node": ">=18"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/5a59c515255a2d2a4a97adaf8bdb53a5fd89c036daaa542c5302de04f41ea57d56b38de034bfabc83364ac1500e621104850237dda6e18b34c60b5ca4d3f55db
+  checksum: 10/57d2355c850bc6d74e549b1e427b6983d472c0af4d1d61f8ed3b852db3e17685e1eefb79207979084e6ebfdd8d882af1af3ddec388a4e91d765701f4e3844f4d
   languageName: node
   linkType: hard
 
@@ -1147,7 +1147,7 @@ __metadata:
     "@favware/cliff-jumper": "npm:6.1.0"
     "@sapphire/framework": "catalog:"
     "@sapphire/pieces": "catalog:"
-    "@sentry/node": "npm:11.24.0"
+    "@sentry/node": "npm:11.25.0"
     "@types/node": "catalog:"
     croner: "npm:^11.1.0"
     tsdown: "catalog:"
@@ -1174,7 +1174,7 @@ __metadata:
     "@types/node": "catalog:"
     "@typescript-eslint/eslint-plugin": "npm:8.75.0"
     "@typescript-eslint/parser": "npm:8.75.0"
-    cz-conventional-changelog: "npm:6.1.1"
+    cz-conventional-changelog: "npm:6.1.2"
     discord.js: "npm:14.28.1"
     eslint: "npm:10.16.0"
     eslint-config-prettier: "npm:10.2.0"
@@ -1989,11 +1989,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sentry/bundler-plugins@npm:11.24.0":
-  version: 11.24.0
-  resolution: "@sentry/bundler-plugins@npm:11.24.0"
+"@sentry/bundler-plugins@npm:11.25.0":
+  version: 11.25.0
+  resolution: "@sentry/bundler-plugins@npm:11.25.0"
   dependencies:
-    "@sentry/core": "npm:11.24.0"
+    "@sentry/core": "npm:11.25.0"
     glob: "npm:^14.0.6"
     magic-string: "npm:~0.30.8 || ^1.0.0"
     oxc-parser: "npm:^0.152.0"
@@ -2006,71 +2006,71 @@ __metadata:
       optional: true
     webpack:
       optional: true
-  checksum: 10/306b4cac618bb622da367e2e00bd878c42cf01f820f20d688ec8d35f8d168814e3c4fb4d214fe1bd8dd42611907a6eaa6433ce2fe0a617cb9a978c742849c762
+  checksum: 10/a62d72714390135c610dd2a0be028b75e95eb0170a9834ee6b91c29c3d1407ffc9cfa5e49d61523dc6aa9bb62ecc74f964968b2d893d2a11d1977d6880d0086b
   languageName: node
   linkType: hard
 
-"@sentry/conventions@npm:^0.37.0":
-  version: 0.37.0
-  resolution: "@sentry/conventions@npm:0.37.0"
-  checksum: 10/51a5e7574ce04ee1747cc16b660aec88dcb83e6cbcaeda3d9a8fc46609bd06375cd0e0b207980b53fbcd544d12fecaefbc32f730ccb82e76d1486760aa7cb52e
+"@sentry/conventions@npm:^0.38.0":
+  version: 0.38.0
+  resolution: "@sentry/conventions@npm:0.38.0"
+  checksum: 10/28f714b2bcb818073c4749a92f750bc2695a3c4889f560fb0010fba6dcea298ff9cd65f0408a960a01ac9e112da3824009dbb15cc3bd59246f53ce8c9c4616a9
   languageName: node
   linkType: hard
 
-"@sentry/core@npm:11.24.0":
-  version: 11.24.0
-  resolution: "@sentry/core@npm:11.24.0"
+"@sentry/core@npm:11.25.0":
+  version: 11.25.0
+  resolution: "@sentry/core@npm:11.25.0"
   dependencies:
-    "@sentry/conventions": "npm:^0.37.0"
-  checksum: 10/1c4066a295c69b8dd128c32caf4805f8e32f13ee9d74a1ed811845e7a4cd168f0f6ee4ec3257a6c23e622b9655412c9cbd19c138f3b9a5830a406441ce36a066
+    "@sentry/conventions": "npm:^0.38.0"
+  checksum: 10/558a74d815f5acd1210348ca6289a005a5eebd514d7f85baa46cc82f94b74b785053691ce978e865918c79964a5cf506ea4564038f3945190bf50595658ff1be
   languageName: node
   linkType: hard
 
-"@sentry/node@npm:11.24.0":
-  version: 11.24.0
-  resolution: "@sentry/node@npm:11.24.0"
+"@sentry/node@npm:11.25.0":
+  version: 11.25.0
+  resolution: "@sentry/node@npm:11.25.0"
   dependencies:
     "@opentelemetry/api": "npm:^1.9.1"
-    "@sentry/bundler-plugins": "npm:11.24.0"
-    "@sentry/conventions": "npm:^0.37.0"
-    "@sentry/core": "npm:11.24.0"
-    "@sentry/opentelemetry": "npm:11.24.0"
-    "@sentry/server-runtime-injection": "npm:11.24.0"
-    "@sentry/server-utils": "npm:11.24.0"
-  checksum: 10/77b7b0d96e5d46e20535ff4329ddcf1fecc8cd2726fd0de3d2fe1776acdd085f044b9e86085f2ef04c03870448727d8a9feb388112df0ce2acb6ded8b977d804
+    "@sentry/bundler-plugins": "npm:11.25.0"
+    "@sentry/conventions": "npm:^0.38.0"
+    "@sentry/core": "npm:11.25.0"
+    "@sentry/opentelemetry": "npm:11.25.0"
+    "@sentry/server-runtime-injection": "npm:11.25.0"
+    "@sentry/server-utils": "npm:11.25.0"
+  checksum: 10/8f1d13e74cb866c623d85ca3424656bd6699b4306161efc72b630f735e12eebffc9cd05413321b0dd7bcb2c0a626c8f50325b6f668d4e4563580cebe5505c073
   languageName: node
   linkType: hard
 
-"@sentry/opentelemetry@npm:11.24.0":
-  version: 11.24.0
-  resolution: "@sentry/opentelemetry@npm:11.24.0"
+"@sentry/opentelemetry@npm:11.25.0":
+  version: 11.25.0
+  resolution: "@sentry/opentelemetry@npm:11.25.0"
   dependencies:
-    "@sentry/conventions": "npm:^0.37.0"
-    "@sentry/core": "npm:11.24.0"
+    "@sentry/conventions": "npm:^0.38.0"
+    "@sentry/core": "npm:11.25.0"
   peerDependencies:
     "@opentelemetry/api": ^1.9.0
-  checksum: 10/0601e8d229276148716800331d0d31b219ca03e9e3148ad8148882e2cd010e328267789a7def7a1836294de4466cbb1f714fef0d61af6644a88f997c26a97556
+  checksum: 10/1c50c2aa1a16befad0fd0cb64594816079298095f9ea10ab4f1f787aff3eaa8f46ebbd2fdab868805db9b6e55ab9d5cd2e697c097de255c89702cf23e0c04746
   languageName: node
   linkType: hard
 
-"@sentry/server-runtime-injection@npm:11.24.0":
-  version: 11.24.0
-  resolution: "@sentry/server-runtime-injection@npm:11.24.0"
+"@sentry/server-runtime-injection@npm:11.25.0":
+  version: 11.25.0
+  resolution: "@sentry/server-runtime-injection@npm:11.25.0"
   dependencies:
-    "@sentry/core": "npm:11.24.0"
-    "@sentry/server-utils": "npm:11.24.0"
-  checksum: 10/110999cd93f348c577f91763c0a43c4f1ee4b1d5b0176295dac1a235485a3cc7388d971647298f09bb0b0f478873a4d7f4a0e4820877a80a79ebd4034508e9d0
+    "@sentry/core": "npm:11.25.0"
+    "@sentry/server-utils": "npm:11.25.0"
+  checksum: 10/aaeaafb4d5fc2086afb6a0a9c649d24865b8fcdb262edff54268f2940d90a2fdc5d5073d0db9eb06c4591814beb18430dbea92e164ae52e957a291b4b09b73fe
   languageName: node
   linkType: hard
 
-"@sentry/server-utils@npm:11.24.0":
-  version: 11.24.0
-  resolution: "@sentry/server-utils@npm:11.24.0"
+"@sentry/server-utils@npm:11.25.0":
+  version: 11.25.0
+  resolution: "@sentry/server-utils@npm:11.25.0"
   dependencies:
     "@opentelemetry/api": "npm:^1.9.1"
-    "@sentry/conventions": "npm:^0.37.0"
-    "@sentry/core": "npm:11.24.0"
-  checksum: 10/35eac7961b6a2523a370801bdd909d566d0bef27ae5e49240fdfb2c693706816e8008ab5e3a463699bd97d9ad1c2ad6173fefc203848835e638d13e857e756e5
+    "@sentry/conventions": "npm:^0.38.0"
+    "@sentry/core": "npm:11.25.0"
+  checksum: 10/5e5a15e2a51a13448825ba85a5eca91a54c18155877dbd0991546dfc15165a404ff6293177db7fea4536c557e7d05d9426d9bc4fe482d1bfceea69a8b746d007
   languageName: node
   linkType: hard
 
@@ -3780,19 +3780,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cz-conventional-changelog@npm:6.1.1":
-  version: 6.1.1
-  resolution: "cz-conventional-changelog@npm:6.1.1"
+"cz-conventional-changelog@npm:6.1.2":
+  version: 6.1.2
+  resolution: "cz-conventional-changelog@npm:6.1.2"
   dependencies:
     "@commitizen/config": "npm:^1.0.1"
     "@commitlint/load": "npm:^21.3.0"
-    "@inquirer/prompts": "npm:^8.8.1"
+    "@inquirer/prompts": "npm:^9.0.0"
     conventional-commit-types: "npm:^3.0.0"
     word-wrap: "npm:^1.2.5"
   dependenciesMeta:
     "@commitlint/load":
       optional: true
-  checksum: 10/f54eaa096faee788f50e4125a7b601eb88c5f129b3aae88d944290f3d67df5fa2976b3c57e73d0812f09920851ef3843fc01c60f8a6a413414fa3361cee077a7
+  checksum: 10/d8094e9aec334d675a7e97a7fe9fc79a9b0c71f4b3f89ba390f422e082e0fc61a2fd61aeb7581e09a207308b92f54b8b69e5c2baff000966790c853471a12495
   languageName: node
   linkType: hard
 
@@ -7139,10 +7139,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mute-stream@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "mute-stream@npm:3.0.0"
-  checksum: 10/bee5db5c996a4585dbffc49e51fea10f3582d7f65441db9bc63126f16269541713c6ccb5a6fe37e08f627967b6eb28dd6b35e54a8dce53cf3837d7e010917b43
+"mute-stream@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "mute-stream@npm:4.0.0"
+  checksum: 10/ba222dabc89a9ec08a35fc826d1096f6ef9f183f119e5ebd89b6f1207a9329ac1da730297a1135e967f3c5b18d0c3f71c3da74650beacced567db7b76d7d2ad8
   languageName: node
   linkType: hard
 
