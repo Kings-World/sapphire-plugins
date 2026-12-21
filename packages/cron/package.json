@@ -28,13 +28,13 @@
 		"check-update": "cliff-jumper --dry-run"
 	},
 	"dependencies": {
-		"croner": "^11.1.0"
+		"croner": "^11.2.0"
 	},
 	"devDependencies": {
 		"@favware/cliff-jumper": "6.1.0",
 		"@sapphire/framework": "catalog:",
 		"@sapphire/pieces": "catalog:",
-		"@sentry/node": "11.27.0",
+		"@sentry/node": "11.28.0",
 		"@types/node": "catalog:",
 		"tsdown": "catalog:",
 		"typescript": "catalog:"
